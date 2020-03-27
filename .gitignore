@@ -11,3 +11,5 @@ runs/
 Untitled.ipynb
 *.ipynb
 checkpoint.pth
+config.bat
+node_modules
