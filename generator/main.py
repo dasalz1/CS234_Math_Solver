@@ -2,6 +2,8 @@
 from __future__ import absolute_import
 from __future__ import print_function
 
+import utils.transport
+import utils.session
 import collections
 import time
 
