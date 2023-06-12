@@ -8,3 +8,5 @@ mathematics_dataset-v1.0/
 __pycache__/
 runs/
 *.whl
+config.bat
+node_modules
